@@ -143,7 +143,20 @@ html {
   transform: scale(1.02);
 }
 
+/* Scroll cue: gentle drift down and back, no bounce */
+@keyframes scroll-cue {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(4px); opacity: 0.6; }
+}
+.scroll-cue {
+  display: inline-block;
+  animation: scroll-cue 2.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .scroll-cue {
+    animation: none;
+  }
   *, ::before, ::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
