@@ -26,7 +26,7 @@ export default function HomePage() {
             {/* Headline */}
             <h1 className="font-display text-display text-primary mb-6 hero-fade-up" style={{ transitionDelay: '100ms' }}>Hello</h1>
             <p className="font-headline-md text-headline-md text-secondary mb-12 max-w-md hero-fade-up" style={{ transitionDelay: '200ms' }}>
-              — I'm Saurabh, building intelligent web applications with AI.
+              — I'm Saurabh, an AI Engineer building Generative AI applications: RAG systems, LLM workflows and AI agents.
             </p>
             {/* Footer elements */}
             <div className="flex items-center gap-12 mt-auto hero-fade-up" style={{ transitionDelay: '400ms' }}>
@@ -53,10 +53,10 @@ export default function HomePage() {
               Building intelligent software with modern web technologies and AI.
             </h2>
             <p className="font-body-lg text-body-lg text-secondary mb-4 max-w-md">
-              I'm a Computer Engineering graduate passionate about building scalable full-stack applications powered by AI. I specialize in React, Next.js, FastAPI, MongoDB, and Retrieval-Augmented Generation (RAG) systems.
+              I build Generative AI applications end to end: RAG systems, LLM workflows and AI agents, from API design and backend to frontend, evaluation and deployment. I work mainly with Python, FastAPI, LangChain, LangGraph and Next.js.
             </p>
             <p className="font-body-lg text-body-lg text-secondary mb-8 max-w-md">
-              I enjoy transforming ideas into production-ready products—from intuitive user interfaces to performant backend services. My focus is writing clean, maintainable code while leveraging AI to solve real-world problems.
+              I'm a Computer Engineering graduate (2026, Honours in Cyber Security, CGPA 9.11), open to AI Engineer, GenAI Engineer, LLM / RAG Engineer and Full-Stack AI Engineer roles, and available to join immediately.
             </p>
             <div className="hidden md:block mt-8 opacity-50">
               <svg fill="none" height="60" viewBox="0 0 120 60" width="120" xmlns="http://www.w3.org/2000/svg">
@@ -91,7 +91,7 @@ export default function HomePage() {
                 </div>
                 <div>
                   <h4 className="font-body-md text-body-md font-semibold text-primary mb-1">Full Stack Development</h4>
-                  <p className="font-caption text-caption text-secondary">Building scalable applications using React, Next.js, FastAPI, Node.js, and MongoDB.</p>
+                  <p className="font-caption text-caption text-secondary">Building scalable applications with Next.js, React, FastAPI, MongoDB, PostgreSQL and Docker.</p>
                 </div>
               </div>
               <div className="flex-1 bg-surface-muted border border-border-hairline rounded-[16px] p-6 flex items-start gap-4">
@@ -100,7 +100,7 @@ export default function HomePage() {
                 </div>
                 <div>
                   <h4 className="font-body-md text-body-md font-semibold text-primary mb-1">AI Engineering</h4>
-                  <p className="font-caption text-caption text-secondary">Developing RAG systems, LLM-powered assistants, vector search, and AI workflows.</p>
+                  <p className="font-caption text-caption text-secondary">Building RAG systems, LangGraph agents, LLM evaluation pipelines and OCR document workflows.</p>
                 </div>
               </div>
             </div>
@@ -146,6 +146,9 @@ export default function HomePage() {
                 <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
                   <img alt="Tailwind CSS" className="w-4 h-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"/> Tailwind CSS
                 </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <span className="w-4 h-4 flex items-center justify-center text-[#444747] text-[8px]">●</span> Zustand
+                </div>
               </div>
             </div>
             {/* Backend (col-span-1) */}
@@ -168,6 +171,9 @@ export default function HomePage() {
                   <span className="w-4 h-4 flex items-center justify-center text-[#444747] text-[8px]">●</span> REST API Design
                 </div>
                 <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <span className="w-4 h-4 flex items-center justify-center text-[#444747] text-[8px]">●</span> Celery
+                </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
                   <img alt="Docker" className="w-4 h-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"/> Docker
                 </div>
               </div>
@@ -181,6 +187,9 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-[6px] bg-[#0B0C0C] border border-[#0B0C0C] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#F9F9F9] cursor-default">
                   <img alt="LangChain" className="w-4 h-4" src="https://cdn.simpleicons.org/langchain/white"/> LangChain
+                </div>
+                <div className="flex items-center gap-[6px] bg-[#0B0C0C] border border-[#0B0C0C] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#F9F9F9] cursor-default">
+                  <span className="w-4 h-4 flex items-center justify-center text-white text-[8px]">●</span> LangGraph
                 </div>
                 <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
                   <img alt="OpenAI API" className="w-4 h-4" src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg"/> OpenAI API
@@ -199,6 +208,15 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-[6px] bg-[#0B0C0C] border border-[#0B0C0C] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#F9F9F9] cursor-default">
                   <span className="w-4 h-4 flex items-center justify-center text-white text-[8px]">●</span> AI Agents
+                </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <img alt="Gemini API" className="w-4 h-4" src="https://cdn.simpleicons.org/googlegemini"/> Gemini API
+                </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <span className="w-4 h-4 flex items-center justify-center text-[#444747] text-[8px]">●</span> Embeddings
+                </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <span className="w-4 h-4 flex items-center justify-center text-[#444747] text-[8px]">●</span> OCR
                 </div>
                 <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
                   <span className="w-4 h-4 flex items-center justify-center text-[#444747] text-[8px]">●</span> BM25 Hybrid Search
@@ -220,6 +238,12 @@ export default function HomePage() {
               <div className="flex flex-wrap gap-2">
                 <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
                   <img alt="MongoDB" className="w-4 h-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"/> MongoDB
+                </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <img alt="PostgreSQL" className="w-4 h-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"/> PostgreSQL
+                </div>
+                <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
+                  <img alt="Redis" className="w-4 h-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"/> Redis
                 </div>
                 <div className="skill-pill flex items-center gap-[6px] bg-[#FFFFFF] border border-[#E5E5E5] rounded-full px-[14px] py-[6px] pl-[10px] font-['Inter'] text-[14px] text-[#1a1c1c] cursor-default">
                   <img alt="MySQL" className="w-4 h-4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"/> MySQL
@@ -316,90 +340,56 @@ export default function HomePage() {
             </div>
             <h2 className="font-['Sora'] text-[48px] font-semibold tracking-[-0.03em] text-[#0B0C0C] mb-4">Work Experience</h2>
             <p className="font-['Inter'] text-[18px] text-[#444747] max-w-[480px]">
-              Building full-stack Generative AI products, from RAG pipelines and LLM agents to production deployment.
+              AI engineering work across RAG, LLM evaluation, agents and full-stack delivery.
             </p>
           </div>
           {/* Timeline */}
           <div className="flex flex-col gap-8">
-            {/* Experience 1: Full Stack AI Engineer */}
+            {/* Experience 1: AI Engineer Intern */}
             <div className="bg-[#F8F8F8] border border-[#E5E5E5] rounded-[24px] p-8 md:p-12 shadow-lg fade-up" style={{ transitionDelay: '0ms' }}>
-              <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-2">
-                <div>
-                  <h3 className="font-['Sora'] text-[24px] font-semibold text-[#0B0C0C] mb-1">Full Stack AI Engineer</h3>
-                  <p className="font-['Inter'] text-[16px] text-[#444747]">Self-Employed · Freelance · Remote</p>
-                </div>
-                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide whitespace-nowrap shrink-0">Sep 2026 – Nov 2026</span>
-              </div>
-              <ul className="flex flex-col gap-3 my-6">
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built full-stack Generative AI apps with Python, FastAPI, Next.js, LangChain, RAG and LLM APIs.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Developed LLM features including AI agents, vector search and prompt-driven workflows.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built REST APIs, authentication and database integrations for AI and SaaS products.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built responsive React/Next.js frontends connected to Python backend services.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Containerized apps with Docker and deployed them to the cloud.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Handled the full development lifecycle: backend, frontend, AI integration, testing and deployment.
-                </li>
-              </ul>
-              <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Python</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">FastAPI</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Next.js</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">React</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">LangChain</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">RAG</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">AI Agents</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Docker</span>
-              </div>
-            </div>
-            {/* Experience 2: AI Engineer Intern */}
-            <div className="bg-[#F8F8F8] border border-[#E5E5E5] rounded-[24px] p-8 md:p-12 shadow-lg fade-up" style={{ transitionDelay: '150ms' }}>
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-2">
                 <div>
                   <h3 className="font-['Sora'] text-[24px] font-semibold text-[#0B0C0C] mb-1">AI Engineer Intern</h3>
                   <p className="font-['Inter'] text-[16px] text-[#444747]">Vaayuh System · Internship · Pune (Hybrid)</p>
                 </div>
-                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide whitespace-nowrap shrink-0">Feb 2026 – Jul 2026</span>
+                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide whitespace-nowrap shrink-0">Jan 2026 – Dec 2026</span>
               </div>
               <ul className="flex flex-col gap-3 my-6">
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built a full-stack RAG platform for natural-language Q&amp;A over PDFs, text documents and live web content.
+                  Delivered client projects end to end, from requirements and API design to testing and deployment, building Generative AI apps with Python, FastAPI, Next.js and LangChain.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Developed the Python/FastAPI backend and Next.js frontend, and containerized the app with Docker.
+                  Implemented JWT/OAuth authentication, role-based access and database integrations.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Benchmarked retrieval strategies: vector search, BM25 hybrid search, Cohere reranking and multi-query RRF fusion.
+                  Built a full-stack RAG application (FastAPI, Next.js, Docker) for Q&amp;A over PDFs, text files and live web content, using GPT-4o via LangChain with ChromaDB.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Integrated GPT-4o through LangChain, with structured prompts that keep answers grounded in the retrieved context.
+                  Benchmarked 4 retrieval strategies (vector search, BM25 hybrid, Cohere reranking, multi-query RRF) and compared semantic, recursive and agentic chunking.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built an LLM-as-a-Judge evaluation pipeline that scores faithfulness, relevance, context precision and recall against a ground-truth Q&amp;A dataset.
+                  Built an LLM-as-a-Judge pipeline scoring faithfulness, answer relevance, context precision and recall against a curated Q&amp;A set.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Compared semantic, recursive and agentic chunking to improve retrieval quality.
+                  Extended it into a Multimodal Enterprise Knowledge Assistant: OCR and layout-aware parsing with page-level citations.
+                </li>
+                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
+                  Built an Intelligent Document Processing service: multiple OCR providers, Pydantic-validated extraction, Celery/Redis async jobs and human review of low-confidence fields.
+                </li>
+                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
+                  RAGOps: built a RAG evaluation and observability platform comparing pipelines on quality, latency and token cost, with request tracing, dataset versioning and regression tests.
+                </li>
+                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
+                  AgentOS: designed a LangGraph agent with human approval gates, PostgreSQL checkpoints, per-tool RBAC, audit logs, Redis idempotency keys and prompt-injection defenses.
                 </li>
               </ul>
               <div className="flex flex-wrap gap-2">
@@ -407,42 +397,36 @@ export default function HomePage() {
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">FastAPI</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Next.js</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">LangChain</span>
+                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">LangGraph</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">GPT-4o</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">ChromaDB</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Cohere</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">BM25</span>
+                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">PostgreSQL</span>
+                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Redis</span>
+                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Celery</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Docker</span>
               </div>
             </div>
-            {/* Experience 3: Full Stack AI Developer */}
-            <div className="bg-[#F8F8F8] border border-[#E5E5E5] rounded-[24px] p-8 md:p-12 shadow-lg fade-up" style={{ transitionDelay: '300ms' }}>
+            {/* Experience 2: Full Stack AI Engineer */}
+            <div className="bg-[#F8F8F8] border border-[#E5E5E5] rounded-[24px] p-8 md:p-12 shadow-lg fade-up" style={{ transitionDelay: '150ms' }}>
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-2">
                 <div>
-                  <h3 className="font-['Sora'] text-[24px] font-semibold text-[#0B0C0C] mb-1">Full Stack AI Developer</h3>
+                  <h3 className="font-['Sora'] text-[24px] font-semibold text-[#0B0C0C] mb-1">Full Stack AI Engineer</h3>
                   <p className="font-['Inter'] text-[16px] text-[#444747]">Self-Employed · Freelance · Remote</p>
                 </div>
-                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide whitespace-nowrap shrink-0">Jan 2025 – Jan 2026</span>
+                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide whitespace-nowrap shrink-0">Oct 2025 – Dec 2025</span>
               </div>
               <ul className="flex flex-col gap-3 my-6">
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built full-stack and AI applications with Python, FastAPI, Next.js, React, TypeScript and MongoDB.
+                  Built AI-powered full-stack applications with Python, FastAPI, Next.js, React, TypeScript and MongoDB, integrating OpenAI, LangChain, RAG and vector search.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Developed Generative AI features using LLMs, OpenAI API, LangChain, RAG, vector search and AI agents.
+                  Delivered multi-tenant SaaS and LLM applications end to end: API design, authentication, role-based access control and testing.
                 </li>
                 <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built IntelliTrack, an AI GitHub issue triage platform that classifies issues, detects duplicates, sets priorities and suggests fixes.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Built multi-tenant SaaS apps with authentication, role-based access control (RBAC) and data isolation.
-                </li>
-                <li className="flex items-start gap-3 font-['Inter'] text-[16px] leading-[26px] text-[#444747]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B0C0C] mt-[10px] shrink-0"></span>
-                  Designed REST APIs and handled testing, deployment and maintenance end to end.
+                  Containerized services with Docker Compose and deployed to Vercel, handling environment configuration, API key management and post-launch fixes.
                 </li>
               </ul>
               <div className="flex flex-wrap gap-2">
@@ -454,7 +438,7 @@ export default function HomePage() {
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">MongoDB</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">OpenAI API</span>
                 <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">LangChain</span>
-                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">RBAC</span>
+                <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747] bg-white">Docker</span>
               </div>
             </div>
           </div>
@@ -480,19 +464,22 @@ export default function HomePage() {
             {/* Card 1: AnswerMap (Image Right) */}
             <div className="project-card bg-[#FFFFFF] border border-[#E5E5E5] rounded-[24px] p-8 md:p-12 flex flex-col md:flex-row gap-12 items-center fade-up group" style={{ transitionDelay: '0ms' }}>
               <div className="flex-1 order-2 md:order-1">
-                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide mb-6">AI · Vision LLM · EdTech</span>
+                <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide mb-6">AI · OCR · EdTech</span>
                 <h3 className="font-['Sora'] text-[32px] font-semibold text-[#0B0C0C] mb-4">AnswerMap</h3>
                 <p className="font-['Inter'] text-[16px] leading-[28px] text-[#444747] mb-8">
-                  AI exam-grading pipeline that reads a printed question paper and a student's handwritten answer sheet, maps each answer to its question, grades it with an LLM, and highlights the matching region on the sheet for the teacher to review. Works with Gemini, Claude or OpenAI.
+                  Extracts handwritten answers from exam sheets and maps each one to its printed question, even when answered out of order. A FastAPI and Celery service runs 3 interchangeable OCR engines behind one interface, cutting Character Error Rate from 0.459 to 0.204, with 267 passing tests. Rebuilt in Next.js with a provider-agnostic LLM layer for Gemini, Claude and OpenAI.
                 </p>
                 <div className="flex flex-wrap gap-2">
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Python</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">FastAPI</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Celery</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Redis</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">TrOCR</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">PaddleOCR</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">RapidOCR</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">LangGraph</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Next.js</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">TypeScript</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Vision LLMs</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Gemini</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">OpenAI API</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">PDF.js</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Docker</span>
                 </div>
                 <div className="flex flex-row gap-3 mt-8">
                   <a href="https://github.com/Saurabh-1706/AnswerMap" target="_blank" rel="noopener noreferrer" className="bg-[#FFFFFF] border border-[#0B0C0C] text-[#0B0C0C] rounded-full px-[28px] py-[12px] font-['Inter'] text-[14px] font-semibold transition-all duration-150 hover:bg-[#F3F3F4] hover:-translate-y-[2px] flex items-center justify-center">View Code ↗</a>
@@ -515,15 +502,17 @@ export default function HomePage() {
                 <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide mb-6">AI · LLM · Python</span>
                 <h3 className="font-['Sora'] text-[32px] font-semibold text-[#0B0C0C] mb-4">RAG Knowledge Assistant</h3>
                 <p className="font-['Inter'] text-[16px] leading-[28px] text-[#444747] mb-8">
-                  Modular RAG pipeline exploring 6 retrieval strategies — hybrid search, Cohere reranking, multi-query RRF, and semantic chunking — with source citations and configurable retrieval modes.
+                  Full-stack RAG app for natural-language Q&amp;A over PDFs, text files and live web content. Benchmarks 4 retrieval strategies (vector search, BM25 hybrid, Cohere reranking and multi-query RRF) and scores answers with an LLM-as-a-Judge pipeline for faithfulness, relevance, context precision and recall.
                 </p>
                 <div className="flex flex-wrap gap-2">
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Python</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">LangChain</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">ChromaDB</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">OpenAI API</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">FastAPI</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">SentenceTransformers</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">LangChain</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">GPT-4o</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">ChromaDB</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Cohere</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Next.js</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Docker</span>
                 </div>
                 <div className="flex flex-row gap-3 mt-8">
                   <a href="https://github.com/Saurabh-1706/rag-knowledge-assistant" target="_blank" rel="noopener noreferrer" className="bg-[#FFFFFF] border border-[#0B0C0C] text-[#0B0C0C] rounded-full px-[28px] py-[12px] font-['Inter'] text-[14px] font-semibold transition-all duration-150 hover:bg-[#F3F3F4] hover:-translate-y-[2px] flex items-center justify-center">View Code ↗</a>
@@ -536,15 +525,15 @@ export default function HomePage() {
                 <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide mb-6">AI · Full Stack · Developer Tools</span>
                 <h3 className="font-['Sora'] text-[32px] font-semibold text-[#0B0C0C] mb-4">IntelliTrack</h3>
                 <p className="font-['Inter'] text-[16px] leading-[28px] text-[#444747] mb-8">
-                  AI-powered GitHub issue intelligence platform — semantic duplicate detection, GPT-4o risk scoring, automated triage, and downloadable PDF reports for any public repository.
+                  AI GitHub issue intelligence platform with a 49-endpoint async FastAPI backend, tested on 14,481 issues from the React repository. Classifies issues, detects duplicates, scores criticality and suggests fixes with GPT-4o-mini, recommends assignees from commit history, streams results over SSE and exports PDF risk reports.
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Next.js</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">FastAPI</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">MongoDB</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Next.js</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">MongoDB Atlas</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">OpenAI API</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">ChromaDB</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">OAuth2</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">SSE</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">OAuth 2.0</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">JWT</span>
                 </div>
                 <div className="flex flex-row gap-3 mt-8">
@@ -569,12 +558,13 @@ export default function HomePage() {
                 <span className="inline-block bg-[#0B0C0C] text-[#F9F9F9] px-4 py-2 rounded-full font-['Inter'] text-[12px] font-semibold tracking-wide mb-6">SaaS · Multi-tenant · Full Stack</span>
                 <h3 className="font-['Sora'] text-[32px] font-semibold text-[#0B0C0C] mb-4">FitSaaS</h3>
                 <p className="font-['Inter'] text-[16px] leading-[28px] text-[#444747] mb-8">
-                  Multi-tenant gym management SaaS with role-based access control, member management, attendance tracking, and branded dashboards for each gym — built for scale.
+                  Multi-tenant gym management platform with path-based tenant routing and request-level data isolation through custom Next.js middleware. Three-tier RBAC (super admin, gym admin, staff) and REST APIs for members, coaches, plans, inventory, billing and revenue.
                 </p>
                 <div className="flex flex-wrap gap-2">
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Next.js</span>
-                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">FastAPI</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">TypeScript</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">MongoDB</span>
+                  <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">NextAuth</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">JWT</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">Tailwind CSS</span>
                   <span className="px-3 py-1 border border-[#E5E5E5] rounded-full font-['Inter'] text-[12px] text-[#444747]">RBAC</span>
